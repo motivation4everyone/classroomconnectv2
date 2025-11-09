@@ -1,0 +1,7 @@
+{
+  "name": "Classroom Connect",
+  "description": "A platform for students and teachers worldwide to share their classroom experiences, fostering cross-cultural learning and collaboration. Features AI-powered tools to summarize, translate, and spark discussions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
